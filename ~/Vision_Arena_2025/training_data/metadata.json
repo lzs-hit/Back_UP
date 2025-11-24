@@ -1,0 +1,14 @@
+{
+  "collection_mode" : "Direct image capture - no detection",
+  "description" : "RM armor images for digit classification training",
+  "samples_per_class" : 
+  [
+    141,
+    115,
+    117,
+    118,
+    109
+  ],
+  "start_time" : "1763887630",
+  "total_samples" : 600
+}
